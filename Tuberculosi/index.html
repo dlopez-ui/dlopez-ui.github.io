@@ -1,44 +1,32 @@
 
 <!DOCTYPE html>
-<!--
-  Aquesta primera línia indica al navegador que estem
-  utilitzant HTML5, que és el llenguatge per crear
-  pàgines web.
--->
-
 <html lang="ca">
-<!-- Indiquem que el contingut de la pàgina és en català. -->
-
 <head>
-  <!-- Aquí posem informació sobre la pàgina web. -->
-
   <meta charset="UTF-8">
-  <!-- Permet mostrar correctament accents, apòstrofs i símbols. -->
-
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Fa que la pàgina s'adapti a la mida de mòbils,
-       tauletes i ordinadors. -->
-
   <title>Mycobacterium tuberculosis</title>
-  <!-- És el títol que apareix a la pestanya del navegador. -->
 
-</head>
-  </script>
-     /* 1. Submenús en mode fosc */
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* 1. Submenús en mode fosc */
     body[data-bs-theme="dark"] .dropdown-menu {
       background-color: #2c2c2c !important;
       border-color: #444;
     }
+
     body[data-bs-theme="dark"] .dropdown-item {
       color: #f8f9fa !important;
     }
+
     body[data-bs-theme="dark"] .dropdown-item:hover,
     body[data-bs-theme="dark"] .dropdown-item:focus {
       background-color: #3c3c3c !important;
       color: #ffffff !important;
     }
 
-    /* 2. Botó mode fosc/clar només icona */
+    /* 2. Botó mode fosc/clar */
     #themeToggle {
       border: none;
       background: transparent;
@@ -46,29 +34,33 @@
       color: inherit;
     }
 
-    /* 3. Hamburguesa blanca en mode fosc */
+    /* 3. Hamburguesa */
     .navbar-toggler {
       border: none;
     }
+
     .navbar-toggler-icon {
       background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280,0,0,0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
     }
+
     body[data-bs-theme="dark"] .navbar-toggler-icon {
       background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
     }
 
-    /* 4. Logo circular i adaptatiu */
+    /* 4. Logo circular */
     .logo {
       width: 40px;
       height: 40px;
       object-fit: cover;
     }
+
     @media (max-width: 576px) {
       .logo {
         width: 30px;
         height: 30px;
       }
     }
+
     @media (min-width: 992px) {
       .logo {
         width: 50px;
@@ -77,163 +69,383 @@
     }
   </style>
 </head>
+
 <body data-bs-theme="light">
-  <!-- Navbar -->
+
+  <!-- BARRA DE NAVEGACIÓ -->
   <nav class="navbar navbar-expand-lg navbar-light shadow sticky-top">
     <div class="container-fluid">
-      <!-- 5. Logo i text -->
+
+      <!-- Logo i nom -->
       <a class="navbar-brand d-flex align-items-center" href="#">
         <img src="logo.png" alt="Logo" class="logo rounded-circle me-2">
         <span class="fw-bold">Web de Diego</span>
       </a>
 
-      <!-- Botó menú mòbil -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <!-- Menú mòbil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav" aria-controls="navbarNav"
+        aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      <!-- Menú -->
       <div class="collapse navbar-collapse" id="navbarNav">
+
+        <!-- Menús de l'esquerra -->
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
           <!-- Projecte 1 -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="https://dlopez-io/.github.io/cerca" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> Projectes de recerca
+            <a class="nav-link dropdown-toggle" href="#"
+              id="proj1Dropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <i class="fa-solid fa-diagram-project me-1"></i>
+              Projectes de recerca
             </a>
+
             <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/cerca"><i class="fa-solid fa-carrot me-1"></i> Recerca Pastanagues</a></li>
-               <li><a class="dropdown-item" href="https://dlopez-ui.github.io/contaminacio"><i class="fa-solid fa-smog me-1"></i> Contaminació i salud respiratòria a El Prat de Llobregat </a></li>
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/cerca">
+                  <i class="fa-solid fa-carrot me-1"></i>
+                  Recerca Pastanagues
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/contaminacio">
+                  <i class="fa-solid fa-smog me-1"></i>
+                  Contaminació i salut respiratòria a El Prat de Llobregat
+                </a>
+              </li>
             </ul>
           </li>
+
           <!-- Projecte 2 -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> 22 dies en 22 peus
+            <a class="nav-link dropdown-toggle" href="#"
+              id="proj2Dropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i>
+              22 dies en 22 peus
             </a>
+
             <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/introduccio"><i class="fa-brands fa-readme me-1"></i> Introducció </a></li>
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/Vectors"><i class="fa-regular fa-compass me-1"></i> Calculem distàncies amb vectors </a></li>
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/Distancia"><i class="fa-solid fa-arrows-left-right-to-line me-1"></i> Calculem distàncies </a></li>
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/introduccio">
+                  <i class="fa-brands fa-readme me-1"></i>
+                  Introducció
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/Vectors">
+                  <i class="fa-regular fa-compass me-1"></i>
+                  Calculem distàncies amb vectors
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/Distancia">
+                  <i class="fa-solid fa-arrows-left-right-to-line me-1"></i>
+                  Calculem distàncies
+                </a>
+              </li>
             </ul>
           </li>
         </ul>
-                  <!-- Projecte 3 -->
+
+        <!-- Menús de la dreta -->
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <!-- Projecte 3 -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i>contaminació y salut de el Prat (Llardins De La Pau)
+            <a class="nav-link dropdown-toggle" href="#"
+              id="proj3Dropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i>
+              Contaminació i salut del Prat (Jardins de la Pau)
             </a>
-            <ul class="dropdown-menu" aria-labelledby="proj3Dropdown">
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/epi"><i class="fa-regular fa-cloud"></i> Environmental Epidemiological Analysis </a></li>
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/DLNM"><i class="fa-solid fa-wind"></i> Scientific WebR Interface for Distributed Lag Non-linear Models </a></li>
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/epidemiologia/"><i class="fa-solid fa-head-side-mask"></i>  Modelos No Lineales de Retardo Distribuido (DLNM) </a></li>
+
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="proj3Dropdown">
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/epi">
+                  <i class="fa-regular fa-cloud me-1"></i>
+                  Environmental Epidemiological Analysis
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/DLNM">
+                  <i class="fa-solid fa-wind me-1"></i>
+                  Scientific WebR Interface for Distributed Lag Non-linear Models
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/epidemiologia/">
+                  <i class="fa-solid fa-head-side-mask me-1"></i>
+                  Modelos No Lineales de Retardo Distribuido (DLNM)
+                </a>
+              </li>
             </ul>
           </li>
-                 <!-- Projecte 4 -->
+
+          <!-- Projecte 4 -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="https://dlopez-ui.github.io/CodisC/" id="proj4Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i>Codis C
+            <a class="nav-link dropdown-toggle"
+              href="https://dlopez-ui.github.io/CodisC/"
+              id="proj4Dropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i>
+              Codis C
             </a>
-            <ul class="dropdown-menu" aria-labelledby="proj4Dropdown">
-              <li><a class="dropdown-item" href="https://dlopez-ui.github.io/CodisC/"><i class="fa-regular fa-cloud"></i> Codis C</a></li>
+
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="proj4Dropdown">
+              <li>
+                <a class="dropdown-item" href="https://dlopez-ui.github.io/CodisC/">
+                  <i class="fa-regular fa-cloud me-1"></i>
+                  Codis C
+                </a>
+              </li>
             </ul>
           </li>
-        
+        </ul>
+
         <!-- Botó mode clar/fosc -->
-        <button id="themeToggle" class="ms-2"><i class="fa-solid fa-moon"></i></button>
+        <button id="themeToggle" class="ms-2" type="button">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
       </div>
     </div>
   </nav>
 
-  <!-- Contingut -->
+  <!-- CONTINGUT ORIGINAL -->
   <main class="container py-5">
-    <h1 class="display-5 fw-bold mb-4">Benvinguts als Projectes</h1>
-    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
- <p class="lead"> Sóc <u> Diego </u> de <b> 4tA ESO </b> de l' <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/"> institut Pompeu Fabra </a>
-<p class="lead"> En aquesta web veurem projectes realitzats durant 4t d'ESO a la matèria de digitalització:</a>
 
-<ul>
-<li>Projecte 1: Comparar aliments ecològics i convencionals pel nivell de nutrients: vitamines, minerals, polifenols i altres substàncies beneficioses.</li>
-<li>Projecte 2: 22 dies i 22 peus: És una cursa nàutica on aprenem a sumar vectors, calcular distàncies en GPS i altres activitats.</li>
-</ul>
-    
+    <h1 class="display-5 fw-bold mb-4">Benvinguts als Projectes</h1>
+
+    <p class="lead">
+      Aquesta és una plantilla web amb menú desplegable, icones Font Awesome,
+      mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant
+      Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer
+      projectes amb el professor Francesc Pérez.
+    </p>
+
+    <p class="lead">
+      Sóc <u>Diego</u> de <b>4tA ESO</b> de l'
+      <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/">
+        institut Pompeu Fabra
+      </a>
+    </p>
+
+    <p class="lead">
+      En aquesta web veurem projectes realitzats durant 4t d'ESO
+      a la matèria de digitalització:
+    </p>
+
+    <ul>
+      <li>
+        Projecte 1: Comparar aliments ecològics i convencionals pel nivell
+        de nutrients: vitamines, minerals, polifenols i altres substàncies beneficioses.
+      </li>
+      <li>
+        Projecte 2: 22 dies i 22 peus: És una cursa nàutica on aprenem
+        a sumar vectors, calcular distàncies en GPS i altres activitats.
+      </li>
+    </ul>
+
   </main>
 
-  <h1><u>Raman K., Yeturu K., Chandra N., (2008), pag. 1–21, targetTB: A target identification pipeline for 
-    Mycobacterium tuberculosis through an interactome, reactome and genome-scale structural analysis, vol. 2, BMC Systems Biology.</u></h1>
-  
-  <p>El estudio analiza las proteínas de Mycobacterium tuberculosis para identificar posibles dianas terapéuticas, utilizando herramientas
-    informáticas que estudian sus interacciones, funciones metabólicas, secuencias genéticas y estructuras tridimensionales. Los investigadores 
-    identificaron 451 proteínas como posibles dianas para desarrollar nuevos medicamentos, algunas relacionadas con la persistencia de la
-    bacteria y la resistencia a los antibióticos. El trabajo concluye que estas proteínas podrían ayudar a desarrollar futuros tratamientos, 
-    aunque necesitan comprobarse mediante experimentos de laboratorio (Raman et al., 2008).</p>
- 
-  <h1><u>Mycobacterium tuberculosis esque aquesta enfermetat te cura?</u></h1>
-    <hr>
-  <p>posar els noms dels autors en linea. Sempre posem primer els autors pel cognom i les inicials del nom,
-    després l'any entre parèntesis, el títol, després el nom de la revista abreujat, el volum i les pàgines que té.</p>
-  <hr>
-  <p class="article-title"><b>Tuberculosis</b></p> 
-<p>La tuberculosi (TB) és una malaltia infecciosa causada pel bacteri Mycobacterium tuberculosis, un microorganisme patogen que afecta principalment el sistema respiratori,
-  especialment el teixit pulmonar. La seva transmissió es produeix per via aèria mitjançant l'aspiració de partícules infeccioses expulsades per persones infectades en tossir,
-  esternudar o parlar. Els principals signes clínics són la tos persistent, febre, astènia, pèrdua de pes, dolor toràcic i sudoració nocturna. Si no es diagnostica i tracta adequadament, 
-  pot provocar lesions pulmonars i disseminar-se a altres òrgans. El tractament es basa en una combinació d'antibiòtics específics administrats durant diversos mesos per eliminar
-  el bacteri i evitar l'aparició de resistències antimicrobianes.</p>
+  <h1>
+    <u>
+      Raman K., Yeturu K., Chandra N., (2008), pag. 1–21, targetTB:
+      A target identification pipeline for Mycobacterium tuberculosis
+      through an interactome, reactome and genome-scale structural analysis,
+      vol. 2, BMC Systems Biology.
+    </u>
+  </h1>
 
-    <img src="Captura de pantalla 2026-12-04 200946.png" alt="Figura 4">
+  <p>
+    El estudio analiza las proteínas de Mycobacterium tuberculosis para
+    identificar posibles dianas terapéuticas, utilizando herramientas
+    informáticas que estudian sus interacciones, funciones metabólicas,
+    secuencias genéticas y estructuras tridimensionales. Los investigadores
+    identificaron 451 proteínas como posibles dianas para desarrollar nuevos
+    medicamentos, algunas relacionadas con la persistencia de la bacteria
+    y la resistencia a los antibióticos. El trabajo concluye que estas
+    proteínas podrían ayudar a desarrollar futuros tratamientos, aunque
+    necesitan comprobarse mediante experimentos de laboratorio (Raman et al., 2008).
+  </p>
+
+  <h1><u>Mycobacterium tuberculosis esque aquesta enfermetat te cura?</u></h1>
+
   <hr>
-  
- <p class="article-title"><b>1. RECONEIXEMENT DE LA LEUCINA</b></p>
-  
-  <p>La LeuRS (leucil-ARNt sintetasa) és un enzim essencial que s'encarrega de reconèixer i identificar l'aminoàcid anomenat leucina. Aquesta identificació es produeix gràcies a una regió específica 
-    de l'enzim que reconeix les característiques químiques de la leucina i permet diferenciar-la d'altres aminoàcids. Aquest procés és fonamental perquè Mycobacterium tuberculosis necessita la leucina 
-    per sintetitzar les seves pròpies proteïnes.</p>
+
+  <p>
+    posar els noms dels autors en linea. Sempre posem primer els autors pel
+    cognom i les inicials del nom, després l'any entre parèntesis, el títol,
+    després el nom de la revista abreujat, el volum i les pàgines que té.
+  </p>
+
+  <hr>
+
+  <p class="article-title"><b>Tuberculosis</b></p>
+
+  <p>
+    La tuberculosi (TB) és una malaltia infecciosa causada pel bacteri
+    Mycobacterium tuberculosis, un microorganisme patogen que afecta
+    principalment el sistema respiratori, especialment el teixit pulmonar.
+    La seva transmissió es produeix per via aèria mitjançant l'aspiració
+    de partícules infeccioses expulsades per persones infectades en tossir,
+    esternudar o parlar. Els principals signes clínics són la tos persistent,
+    febre, astènia, pèrdua de pes, dolor toràcic i sudoració nocturna.
+    Si no es diagnostica i tracta adequadament, pot provocar lesions pulmonars
+    i disseminar-se a altres òrgans. El tractament es basa en una combinació
+    d'antibiòtics específics administrats durant diversos mesos per eliminar
+    el bacteri i evitar l'aparició de resistències antimicrobianes.
+  </p>
+
+  <img src="Captura de pantalla 2026-12-04 200946.png" alt="Figura 4">
+
+  <hr>
+
+  <p class="article-title"><b>1. RECONEIXEMENT DE LA LEUCINA</b></p>
+
+  <p>
+    La LeuRS (leucil-ARNt sintetasa) és un enzim essencial que s'encarrega
+    de reconèixer i identificar l'aminoàcid anomenat leucina. Aquesta
+    identificació es produeix gràcies a una regió específica de l'enzim
+    que reconeix les característiques químiques de la leucina i permet
+    diferenciar-la d'altres aminoàcids. Aquest procés és fonamental perquè
+    Mycobacterium tuberculosis necessita la leucina per sintetitzar les
+    seves pròpies proteïnes.
+  </p>
+
   <img src="Captura de pantalla 2026-12-04 183302.png" alt="Figura 4">
 
- <p class="article-title"><b>2. UNIÓ DE LA LEUCINA A L'ARNt</b></p>
-  
-  <p>Una vegada identificada la leucina, la LeuRS utilitza energia de l'ATP (adenosina trifosfat) per activar-la. Durant aquest procés, es forma una molècula intermèdia anomenada leucil-AMP, que facilita la posterior unió
-    de la leucina al seu ARN de transferència corresponent (ARNt). D'aquesta manera, es forma un complex anomenat leucil-ARNt, que transporta la leucina fins al ribosoma, on es fabriquen les proteïnes.</p>
-  
+  <p class="article-title"><b>2. UNIÓ DE LA LEUCINA A L'ARNt</b></p>
+
+  <p>
+    Una vegada identificada la leucina, la LeuRS utilitza energia de l'ATP
+    (adenosina trifosfat) per activar-la. Durant aquest procés, es forma
+    una molècula intermèdia anomenada leucil-AMP, que facilita la posterior
+    unió de la leucina al seu ARN de transferència corresponent (ARNt).
+    D'aquesta manera, es forma un complex anomenat leucil-ARNt, que
+    transporta la leucina fins al ribosoma, on es fabriquen les proteïnes.
+  </p>
+
   <p class="article-title"><b>3. FABRICACIÓ DE PROTEÏNES</b></p>
 
-  <p>Una vegada que la leucina està unida a l'ARNt, aquest la transporta fins al ribosoma, que és l'estructura cel·lular encarregada de fabricar les proteïnes. Allà, l'ARNt reconeix una seqüència específica de l'ARN missatger 
-    (ARNm) mitjançant el seu anticodó. Això permet incorporar la leucina en la posició correcta d'una cadena d'aminoàcids. A mesura que s'afegeixen més aminoàcids, aquesta cadena creix fins a formar una proteïna funcional 
-    necessària per al metabolisme, el creixement i la supervivència del bacteri.</p>
-  
+  <p>
+    Una vegada que la leucina està unida a l'ARNt, aquest la transporta
+    fins al ribosoma, que és l'estructura cel·lular encarregada de fabricar
+    les proteïnes. Allà, l'ARNt reconeix una seqüència específica de l'ARN
+    missatger (ARNm) mitjançant el seu anticodó. Això permet incorporar
+    la leucina en la posició correcta d'una cadena d'aminoàcids. A mesura
+    que s'afegeixen més aminoàcids, aquesta cadena creix fins a formar
+    una proteïna funcional necessària per al metabolisme, el creixement
+    i la supervivència del bacteri.
+  </p>
+
   <img src="Captura de pantalla 2026-12-04 190038.png" alt="Figura 4">
-  
- <p class="article-title"><b>4. CORRECCIÓ D'ERRORS</b></p>
-  <p>La LeuRS també disposa d'un mecanisme de correcció conegut com a proofreading o edició enzimàtica, que li permet detectar i corregir errors durant la unió dels aminoàcids. Aquest mecanisme és especialment
-    important perquè alguns aminoàcids, com la isoleucina, tenen característiques químiques semblants a la leucina. Per evitar confusions, la LeuRS disposa d'un centre d'edició que permet eliminar els aminoàcids 
-    incorrectes abans que s'incorporin a les proteïnes. D'aquesta manera, es garanteix una major precisió en la síntesi proteica i es redueix la possibilitat de produir proteïnes defectuoses.</p>
-   
-  <hr>
-    <p class="article-title"><b>5AGR</b></p>
-    <img src="Captura de pantalla 2026-12-04 191718.png" alt="Figura 4">
-  <hr>
-  <p>La 5AGR es una estructura tridimensional del dominio de edición de la proteína LeuRS de Mycobacterium tuberculosis. Esta parte
-    de la proteína se encarga de revisar y corregir posibles errores cuando se unen los aminoácidos al ARN de transferencia (ARNt), 
-    eliminando aquellos que son incorrectos para evitar errores durante la fabricación de proteínas. En esta estructura, los investigadores 
-    observaron el dominio de edición unido a un compuesto experimental basado en oxaborol, que permite estudiar cómo se puede bloquear
-    la actividad de la LeuRS e interferir en la síntesis de proteínas de la bacteria.</p>
 
-    <hr>
-    <p class="article-title"><b>5AGT</b></p>
-    <img src="Captura de pantalla 2026-12-04 193646.png" alt="Figura 4">
-  <hr>
-  <p>La 5AGT es una estructura tridimensional del dominio de edición de la proteína LeuRS de Mycobacterium tuberculosis. Esta parte de la proteína se encarga de 
-    revisar y corregir posibles errores durante la unión de aminoácidos al ARN de transferencia (ARNt). En esta estructura, los investigadores observaron cómo el 
-    çdominio de edición se une a un compuesto experimental basado en oxaborol, formando un complejo con AMP. Este compuesto permite estudiar el mecanismo de inhibición
-    de la LeuRS, llamado OBORT, que consiste en atrapar el ARNt en la proteína e impedir que realice correctamente su función. De esta manera, los investigadores estudian 
-    cómo bloquear la síntesis de proteínas de la bacteria.</p>
+  <p class="article-title"><b>4. CORRECCIÓ D'ERRORS</b></p>
 
-      <hr>
-    <p class="article-title"><b>5AGS</b></p>
-    <img src="Captura de pantalla 2026-12-04 194052.png" alt="Figura 4">
+  <p>
+    La LeuRS també disposa d'un mecanisme de correcció conegut com a
+    proofreading o edició enzimàtica, que li permet detectar i corregir
+    errors durant la unió dels aminoàcids. Aquest mecanisme és especialment
+    important perquè alguns aminoàcids, com la isoleucina, tenen
+    característiques químiques semblants a la leucina. Per evitar confusions,
+    la LeuRS disposa d'un centre d'edició que permet eliminar els aminoàcids
+    incorrectes abans que s'incorporin a les proteïnes. D'aquesta manera,
+    es garanteix una major precisió en la síntesi proteica i es redueix
+    la possibilitat de produir proteïnes defectuoses.
+  </p>
+
   <hr>
-  <p>La 5AGS es una estructura tridimensional del dominio de edición de la proteína LeuRS de Mycobacterium tuberculosis. Esta parte de la proteína se encarga de revisar
-    y corregir posibles errores durante la unión de aminoácidos al ARN de transferencia (ARNt). En esta estructura, los investigadores observaron cómo el dominio de edición
-   se une a un compuesto experimental basado en oxaborol, que forma un complejo con AMP. Este compuesto utiliza un mecanismo llamado OBORT, que permite atrapar el ARNt en 
-    la proteína e impedir que realice correctamente su función. De esta manera, se puede estudiar cómo bloquear la LeuRS e interferir en la fabricación de proteínas de la bacteria.</p>
+
+  <p class="article-title"><b>5AGR</b></p>
+
+  <img src="Captura de pantalla 2026-12-04 191718.png" alt="Figura 4">
+
+  <hr>
+
+  <p>
+    La 5AGR es una estructura tridimensional del dominio de edición de la
+    proteína LeuRS de Mycobacterium tuberculosis. Esta parte de la proteína
+    se encarga de revisar y corregir posibles errores cuando se unen los
+    aminoácidos al ARN de transferencia (ARNt), eliminando aquellos que
+    son incorrectos para evitar errores durante la fabricación de proteínas.
+    En esta estructura, los investigadores observaron el dominio de edición
+    unido a un compuesto experimental basado en oxaborol, que permite
+    estudiar cómo se puede bloquear la actividad de la LeuRS e interferir
+    en la síntesis de proteínas de la bacteria.
+  </p>
+
+  <hr>
+
+  <p class="article-title"><b>5AGT</b></p>
+
+  <img src="Captura de pantalla 2026-12-04 193646.png" alt="Figura 4">
+
+  <hr>
+
+  <p>
+    La 5AGT es una estructura tridimensional del dominio de edición de la
+    proteína LeuRS de Mycobacterium tuberculosis. Esta parte de la proteína
+    se encarga de revisar y corregir posibles errores durante la unión de
+    aminoácidos al ARN de transferencia (ARNt). En esta estructura, los
+    investigadores observaron cómo el dominio de edición se une a un
+    compuesto experimental basado en oxaborol, formando un complejo con AMP.
+    Este compuesto permite estudiar el mecanismo de inhibición de la LeuRS,
+    llamado OBORT, que consiste en atrapar el ARNt en la proteína e impedir
+    que realice correctamente su función. De esta manera, los investigadores
+    estudian cómo bloquear la síntesis de proteínas de la bacteria.
+  </p>
+
+  <hr>
+
+  <p class="article-title"><b>5AGS</b></p>
+
+  <img src="Captura de pantalla 2026-12-04 194052.png" alt="Figura 4">
+
+  <hr>
+
+  <p>
+    La 5AGS es una estructura tridimensional del dominio de edición de la
+    proteína LeuRS de Mycobacterium tuberculosis. Esta parte de la proteína
+    se encarga de revisar y corregir posibles errores durante la unión de
+    aminoácidos al ARN de transferencia (ARNt). En esta estructura, los
+    investigadores observaron cómo el dominio de edición se une a un
+    compuesto experimental basado en oxaborol, que forma un complejo con AMP.
+    Este compuesto utiliza un mecanismo llamado OBORT, que permite atrapar
+    el ARNt en la proteína e impedir que realice correctamente su función.
+    De esta manera, se puede estudiar cómo bloquear la LeuRS e interferir
+    en la fabricación de proteínas de la bacteria.
+  </p>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Mode clar/fosc amb canvi d'icona
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = themeToggle.querySelector('i');
+
+    themeToggle.addEventListener('click', () => {
+      if (document.body.getAttribute('data-bs-theme') === 'dark') {
+        document.body.setAttribute('data-bs-theme', 'light');
+        themeIcon.classList.remove('fa-sun');
+        themeIcon.classList.add('fa-moon');
+      } else {
+        document.body.setAttribute('data-bs-theme', 'dark');
+        themeIcon.classList.remove('fa-moon');
+        themeIcon.classList.add('fa-sun');
+      }
+    });
+  </script>
+
 </body>
 </html>
